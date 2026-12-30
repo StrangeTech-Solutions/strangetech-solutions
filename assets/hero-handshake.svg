@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 540" width="680" height="540" role="img" aria-label="Illustration of a local business client and a developer shaking hands">
+  <defs>
+    <!-- Backdrop blob gradients -->
+    <linearGradient id="blobMain" x1="0.12" y1="0.06" x2="0.88" y2="0.94">
+      <stop offset="0%" stop-color="#19343d"/>
+      <stop offset="55%" stop-color="#124e5e"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="blobWave" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102127" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#0b3a47" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="groundGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10242c" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#152b34" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <!-- Soft ambient glow behind handshake -->
+    <radialGradient id="shakeGlow" cx="50%" cy="54%" r="30%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cloud gradient -->
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F5F5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <!-- Subtle gold botanical accent (rare use) -->
+    <linearGradient id="goldLeaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8f7420" stop-opacity="0.58"/>
+    </linearGradient>
+
+    <!-- Speech bubbles -->
+    <linearGradient id="bubbleLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#242424"/>
+      <stop offset="100%" stop-color="#1a262a"/>
+    </linearGradient>
+    <linearGradient id="bubbleRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#155e75"/>
+    </linearGradient>
+
+    <!-- Client outfit -->
+    <linearGradient id="clientJacket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#31393f"/>
+      <stop offset="100%" stop-color="#1e2428"/>
+    </linearGradient>
+    <linearGradient id="clientJacketSleeve" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#2a3238"/>
+      <stop offset="100%" stop-color="#1c2226"/>
+    </linearGradient>
+
+    <!-- Developer outfit -->
+    <linearGradient id="devShirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="devShirtShade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#0b5568"/>
+    </linearGradient>
+
+    <!-- Devices -->
+    <linearGradient id="laptopBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F5F5"/>
+      <stop offset="100%" stop-color="#cbd7dc"/>
+    </linearGradient>
+    <linearGradient id="tabletBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2d3438"/>
+      <stop offset="100%" stop-color="#161b1e"/>
+    </linearGradient>
+
+    <clipPath id="blobClip">
+      <path d="M 96 184 C 148 112, 248 122, 336 86 C 424 50, 530 16, 610 74 C 674 120, 676 248, 636 338 C 594 430, 514 488, 408 506 C 296 524, 174 498, 110 420 C 44 342, 46 254, 96 184 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main organic cyan-slate blob -->
+  <path d="M 96 184 C 148 112, 248 122, 336 86 C 424 50, 530 16, 610 74 C 674 120, 676 248, 636 338 C 594 430, 514 488, 408 506 C 296 524, 174 498, 110 420 C 44 342, 46 254, 96 184 Z" fill="url(#blobMain)"/>
+
+  <!-- Interior layered scenery -->
+  <g clip-path="url(#blobClip)">
+    <!-- Subtle tech grid inside upper backdrop -->
+    <g stroke="#22D3EE" stroke-opacity="0.065" stroke-width="1">
+      <line x1="120" y1="40" x2="120" y2="380"/>
+      <line x1="200" y1="40" x2="200" y2="380"/>
+      <line x1="280" y1="20" x2="280" y2="380"/>
+      <line x1="360" y1="20" x2="360" y2="380"/>
+      <line x1="440" y1="20" x2="440" y2="380"/>
+      <line x1="520" y1="20" x2="520" y2="380"/>
+      <line x1="600" y1="40" x2="600" y2="380"/>
+      <line x1="40" y1="110" x2="680" y2="110"/>
+      <line x1="40" y1="190" x2="680" y2="190"/>
+      <line x1="40" y1="270" x2="680" y2="270"/>
+    </g>
+
+    <!-- Soft clouds -->
+    <path d="M 488 134 h 108 a 18 18 0 0 0 0 -36 a 26 26 0 0 0 -48 -10 a 22 22 0 0 0 -38 14 a 16 16 0 0 0 -22 32 z" fill="url(#cloudGrad)"/>
+    <path d="M 326 206 h 74 a 12 12 0 0 0 0 -24 a 17 17 0 0 0 -32 -7 a 14 14 0 0 0 -26 9 a 11 11 0 0 0 -16 22 z" fill="url(#cloudGrad)" opacity="0.72"/>
+    <path d="M 86 204 h 62 a 11 11 0 0 0 0 -22 a 15 15 0 0 0 -28 -6 a 12 12 0 0 0 -22 8 a 10 10 0 0 0 -12 20 z" fill="url(#cloudGrad)" opacity="0.65"/>
+
+    <!-- Rolling darker wave -->
+    <path d="M 20 344 C 150 296, 240 364, 358 332 C 472 302, 560 356, 680 318 L 680 540 L 20 540 Z" fill="url(#blobWave)"/>
+
+    <!-- Ground plane -->
+    <path d="M 20 426 C 180 416, 480 416, 680 428 L 680 540 L 20 540 Z" fill="url(#groundGrad)"/>
+
+    <!-- Soft cyan radial glow behind handshake -->
+    <ellipse cx="342" cy="282" rx="145" ry="125" fill="url(#shakeGlow)"/>
+
+    <!-- Delicate top rim highlight -->
+    <path d="M 96 184 C 148 112, 248 122, 336 86 C 424 50, 530 16, 610 74" fill="none" stroke="#22D3EE" stroke-opacity="0.34" stroke-width="2"/>
+  </g>
+
+  <!-- Subtle gold botanical leaves (left & right outer balance) -->
+  <g transform="translate(82 222)">
+    <path d="M 30 120 C 30 80, 30 36, 30 8" fill="none" stroke="#F5F5F5" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 30 18 C 16 12, 14 0, 30 0 C 46 0, 44 12, 30 18 Z" fill="url(#goldLeaf)"/>
+    <path d="M 28 46 C 4 44, -2 24, 14 22 C 24 21, 29 36, 28 46 Z" fill="url(#goldLeaf)"/>
+    <path d="M 32 46 C 56 44, 62 24, 46 22 C 36 21, 31 36, 32 46 Z" fill="url(#goldLeaf)"/>
+    <path d="M 28 78 C 0 74, -4 52, 12 50 C 24 49, 29 66, 28 78 Z" fill="url(#goldLeaf)"/>
+    <path d="M 32 78 C 60 74, 64 52, 48 50 C 36 49, 31 66, 32 78 Z" fill="url(#goldLeaf)"/>
+    <path d="M 28 106 C 6 104, 2 84, 16 82 C 24 81, 29 94, 28 106 Z" fill="url(#goldLeaf)"/>
+    <path d="M 32 106 C 54 104, 58 84, 44 82 C 36 81, 31 94, 32 106 Z" fill="url(#goldLeaf)"/>
+  </g>
+
+  <g transform="translate(540 256) scale(0.84)">
+    <path d="M 30 120 C 30 80, 30 36, 30 8" fill="none" stroke="#F5F5F5" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 30 18 C 16 12, 14 0, 30 0 C 46 0, 44 12, 30 18 Z" fill="url(#goldLeaf)"/>
+    <path d="M 28 46 C 4 44, -2 24, 14 22 C 24 21, 29 36, 28 46 Z" fill="url(#goldLeaf)"/>
+    <path d="M 32 46 C 56 44, 62 24, 46 22 C 36 21, 31 36, 32 46 Z" fill="url(#goldLeaf)"/>
+    <path d="M 28 78 C 0 74, -4 52, 12 50 C 24 49, 29 66, 28 78 Z" fill="url(#goldLeaf)"/>
+    <path d="M 32 78 C 60 74, 64 52, 48 50 C 36 49, 31 66, 32 78 Z" fill="url(#goldLeaf)"/>
+    <path d="M 28 106 C 6 104, 2 84, 16 82 C 24 81, 29 94, 28 106 Z" fill="url(#goldLeaf)"/>
+    <path d="M 32 106 C 54 104, 58 84, 44 82 C 36 81, 31 94, 32 106 Z" fill="url(#goldLeaf)"/>
+  </g>
+
+  <!-- Ground contact shadows -->
+  <ellipse cx="222" cy="472" rx="82" ry="12" fill="#091114" fill-opacity="0.58"/>
+  <ellipse cx="476" cy="472" rx="70" ry="12" fill="#091114" fill-opacity="0.58"/>
+
+  <!-- Speech bubbles positioned cleanly ABOVE both heads -->
+  <g transform="translate(114 76)">
+    <rect x="0" y="0" width="92" height="42" rx="11" fill="url(#bubbleLeft)" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.5"/>
+    <path d="M 68 41 L 82 41 L 82 55 Z" fill="#1d282c"/>
+    <path d="M 68 42 L 82 55 L 82 41" fill="none" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.5" stroke-linejoin="round"/>
+    <circle cx="26" cy="21" r="4.8" fill="#22D3EE"/>
+    <circle cx="46" cy="21" r="4.8" fill="#22D3EE" fill-opacity="0.72"/>
+    <circle cx="66" cy="21" r="4.8" fill="#22D3EE" fill-opacity="0.45"/>
+  </g>
+
+  <g transform="translate(362 66)">
+    <rect x="0" y="0" width="92" height="42" rx="11" fill="url(#bubbleRight)" stroke="#67E8F9" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M 10 41 L 26 41 L 10 55 Z" fill="#0f6982"/>
+    <circle cx="26" cy="21" r="4.8" fill="#F5F5F5" fill-opacity="0.95"/>
+    <circle cx="46" cy="21" r="4.8" fill="#F5F5F5" fill-opacity="0.7"/>
+    <circle cx="66" cy="21" r="4.8" fill="#F5F5F5" fill-opacity="0.45"/>
+  </g>
+
+  <!-- =========================================================
+       LEFT CHARACTER: LOCAL BUSINESS CLIENT
+       ========================================================= -->
+  <g id="client-figure">
+    <!-- Back leg (natural step forward) -->
+    <path d="M 218 310 C 204 352, 180 400, 162 440 L 178 446 C 202 406, 224 360, 240 318 Z" fill="#171d20"/>
+    <!-- Back ankle & curved shoe -->
+    <path d="M 164 436 L 156 452 L 171 459 L 179 443 Z" fill="#c79e8b"/>
+    <path d="M 157 449 L 138 456 C 133 458, 134 466, 141 469 L 179 474 C 186 475, 190 470, 186 465 L 172 453 Z" fill="#1b1c1d"/>
+
+    <!-- Front leg (tapered smoothly to ankle) -->
+    <path d="M 230 308 C 231 358, 234 406, 238 452 L 254 452 C 260 404, 262 356, 262 308 Z" fill="#20282c"/>
+    <!-- Subtle inner seam highlight -->
+    <path d="M 244 316 L 246 448" stroke="#F5F5F5" stroke-opacity="0.06" stroke-width="1"/>
+    <!-- Front ankle & shoe -->
+    <path d="M 239 450 L 240 460 L 254 460 L 254 450 Z" fill="#d8b3a0"/>
+    <path d="M 238 458 C 254 456, 272 460, 286 463 C 292 464, 293 471, 285 472 L 238 472 C 233 472, 233 464, 238 458 Z" fill="#24272a"/>
+
+    <!-- Back arm behind torso holding tablet -->
+    <path d="M 248 214 C 264 242, 272 272, 278 298 L 260 300 C 254 276, 246 248, 236 220 Z" fill="#181e22"/>
+
+    <!-- Tablet tucked cleanly under client's arm -->
+    <g transform="translate(244 276) rotate(12)">
+      <rect x="0" y="0" width="54" height="38" rx="4.5" fill="#22D3EE" fill-opacity="0.72"/>
+      <rect x="2" y="2" width="50" height="34" rx="3.5" fill="url(#tabletBody)"/>
+      <line x1="8" y1="11" x2="36" y2="11" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
+      <line x1="8" y1="18" x2="28" y2="18" stroke="#F5F5F5" stroke-opacity="0.38" stroke-width="2" stroke-linecap="round"/>
+      <line x1="8" y1="25" x2="40" y2="25" stroke="#F5F5F5" stroke-opacity="0.24" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Torso (rounded shoulders, tailored dark jacket sweater) -->
+    <path d="M 204 202 C 222 190, 246 192, 258 208 C 266 220, 268 256, 264 316 C 244 322, 214 322, 198 314 C 194 268, 190 220, 204 202 Z" fill="url(#clientJacket)"/>
+    <!-- Crisp white shirt collar -->
+    <path d="M 222 192 C 232 198, 244 198, 252 192 L 246 212 L 236 206 L 222 212 L 214 198 Z" fill="#F5F5F5"/>
+    <path d="M 222 194 L 236 206 L 222 212 L 214 198 Z" fill="#dde5e8"/>
+    <!-- Small cyan pocket bar accent -->
+    <rect x="208" y="242" width="14" height="3" rx="1.5" fill="#22D3EE" fill-opacity="0.72"/>
+
+    <!-- Neck & head (clean proportions) -->
+    <path d="M 229 176 L 245 176 L 246 196 C 240 200, 232 200, 228 196 Z" fill="#c79e8b"/>
+    <path d="M 224 142 C 224 128, 251 128, 255 144 C 258 158, 256 175, 245 182 C 234 188, 224 178, 222 164 Z" fill="#d8b3a0"/>
+    <circle cx="221.5" cy="158" r="4.5" fill="#c79e8b"/>
+    <!-- Hair -->
+    <path d="M 218 158 C 210 144, 215 126, 233 124 C 244 122, 255 122, 260 130 C 265 137, 258 142, 250 139 C 238 136, 230 140, 227 152 L 224 162 Z" fill="#3b2820"/>
+
+    <!-- Hand tucked neatly on tablet edge -->
+    <path d="M 258 294 C 263 289, 273 290, 275 297 C 276 303, 269 306, 261 304 Z" fill="#d8b3a0"/>
+
+    <!-- Front arm reaching smoothly to shake hands -->
+    <path d="M 206 212 C 194 234, 198 264, 222 276 L 315 286 L 316 269 L 234 256 C 228 244, 225 228, 222 214 Z" fill="url(#clientJacketSleeve)"/>
+    <!-- Sleeve highlight crease -->
+    <path d="M 222 276 L 314 286" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1.3"/>
+    <!-- Crisp white shirt cuff -->
+    <rect x="311" y="269" width="7" height="17" rx="2" fill="#F5F5F5"/>
+  </g>
+
+  <!-- =========================================================
+       RIGHT CHARACTER: WEB DEVELOPER
+       ========================================================= -->
+  <g id="developer-figure">
+    <!-- Left leg (tapered smoothly to ankle) -->
+    <path d="M 442 310 C 443 358, 444 406, 446 452 L 462 452 C 464 404, 466 356, 468 310 Z" fill="#181b1e"/>
+    <path d="M 446 450 L 446 460 L 461 460 L 461 450 Z" fill="#c29682"/>
+    <path d="M 462 458 C 446 456, 430 460, 417 463 C 410 464, 409 471, 417 472 L 462 472 C 467 472, 467 464, 462 458 Z" fill="#1a1f22"/>
+
+    <!-- Right leg -->
+    <path d="M 476 310 C 478 358, 482 406, 485 452 L 501 452 C 504 406, 504 358, 502 310 Z" fill="#23282c"/>
+    <path d="M 486 450 L 486 460 L 500 460 L 500 450 Z" fill="#d2a892"/>
+    <path d="M 502 458 C 486 456, 470 460, 456 463 C 450 464, 449 471, 456 472 L 502 472 C 508 472, 508 464, 502 458 Z" fill="#252c31"/>
+
+    <!-- Right arm reaching forward to shake hands (rolled sleeve) -->
+    <path d="M 446 210 C 430 226, 414 246, 396 266 L 408 278 C 428 260, 444 242, 456 226 Z" fill="url(#devShirtShade)"/>
+    <!-- Exposed forearm extending straight to handshake -->
+    <path d="M 402 266 L 352 271 L 352 285 L 407 280 Z" fill="#d2a892"/>
+    <!-- Clean rolled white sleeve cuff -->
+    <path d="M 392 262 L 402 254 L 414 270 L 404 278 Z" fill="#F5F5F5" stroke="#d2dee2" stroke-width="0.6"/>
+
+    <!-- Torso (tailored cyan-teal collared shirt) -->
+    <path d="M 440 206 C 456 192, 486 192, 502 208 C 512 222, 510 264, 506 318 C 486 324, 458 324, 438 318 C 436 270, 432 224, 440 206 Z" fill="url(#devShirt)"/>
+    <!-- Subtle shirt center placket -->
+    <line x1="464" y1="210" x2="464" y2="320" stroke="#0c4d5e" stroke-opacity="0.38" stroke-width="2"/>
+    <!-- Crisp white collar -->
+    <path d="M 454 192 C 464 198, 474 198, 480 192 L 474 210 L 464 205 L 456 212 L 444 200 Z" fill="#F5F5F5"/>
+    <path d="M 454 194 L 464 205 L 456 212 L 444 200 Z" fill="#dde7ea"/>
+    <!-- Minimal dark charcoal tie -->
+    <path d="M 464 206 L 469 212 L 466 264 L 461 273 L 456 264 L 460 212 Z" fill="#1c2125"/>
+
+    <!-- Left arm bent holding slim laptop -->
+    <path d="M 498 212 C 518 228, 530 250, 524 270 C 518 282, 504 288, 486 290 L 484 274 C 498 270, 508 264, 506 254 C 504 242, 498 232, 492 224 Z" fill="url(#devShirtShade)"/>
+    <!-- Rolled cuff -->
+    <path d="M 488 270 L 498 267 L 502 287 L 492 290 Z" fill="#F5F5F5"/>
+
+    <!-- Slim silver-white laptop -->
+    <g transform="translate(426 258) rotate(-15)">
+      <rect x="0" y="0" width="64" height="44" rx="4.5" fill="url(#laptopBody)"/>
+      <rect x="0" y="39" width="64" height="5" rx="2" fill="#9fb2b8"/>
+      <circle cx="32" cy="20" r="4.2" fill="#22D3EE"/>
+    </g>
+
+    <!-- Hand cradling bottom of laptop -->
+    <path d="M 488 276 C 481 274, 473 278, 474 285 C 475 291, 486 292, 492 286 Z" fill="#d2a892"/>
+
+    <!-- Neck & head (clean proportions) -->
+    <path d="M 456 176 L 472 176 L 472 196 C 466 200, 458 200, 454 196 Z" fill="#be927e"/>
+    <path d="M 445 144 C 446 128, 475 128, 477 144 C 479 158, 475 176, 464 182 C 452 188, 443 176, 443 162 Z" fill="#d2a892"/>
+    <circle cx="477" cy="158" r="4.5" fill="#be927e"/>
+    <!-- Modern dark hair -->
+    <path d="M 443 146 C 441 128, 457 122, 471 124 C 485 126, 487 146, 479 160 L 475 153 C 471 141, 460 138, 445 148 Z" fill="#14191e"/>
+  </g>
+
+  <!-- =========================================================
+       FOCAL POINT: CLEAN CLASPED HANDSHAKE
+       ========================================================= -->
+  <g id="handshake">
+    <!-- Subtle soft cyan glow behind hands (no harsh overlapping dashes) -->
+    <circle cx="336" cy="278" r="22" fill="#22D3EE" fill-opacity="0.16"/>
+
+    <!-- Client hand reaching right -->
+    <path d="M 316 269 L 336 269 C 344 269, 349 274, 347 280 C 345 286, 338 288, 329 287 L 316 285 Z" fill="#d8b3a0"/>
+    <!-- Developer hand clasping left -->
+    <path d="M 355 270 L 338 271 C 331 272, 327 277, 329 283 C 332 289, 340 290, 348 287 L 355 284 Z" fill="#d2a892"/>
+    <!-- Clean finger crease lines -->
+    <path d="M 332 277 L 341 277 M 332 281 L 341 281 M 333 285 L 340 285" stroke="#a67a66" stroke-width="1.35" stroke-linecap="round"/>
+
+    <!-- Subtle cyan connection ticks above handshake -->
+    <line x1="336" y1="244" x2="336" y2="252" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
+    <line x1="319" y1="250" x2="324" y2="256" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
+    <line x1="353" y1="250" x2="348" y2="256" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
