@@ -233,34 +233,44 @@
     <!-- 3. WORK -->
     <section class="section" id="work" aria-labelledby="work-heading">
       <div class="wrap">
-        <div class="section-head reveal">
-          <h2 id="work-heading">Our <span>work</span></h2>
-          <p class="section-sub">Personal projects built by our founder.</p>
+        <div class="section-head work-head reveal">
+          <div>
+            <h2 id="work-heading">Our <span>work</span></h2>
+            <p class="section-sub">Ready-to-customize website demos across key business sectors.</p>
+          </div>
+          <div class="work-controls" aria-label="Scroll work showcase">
+            <button type="button" class="work-arrow" id="work-prev" aria-label="Previous demo">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button type="button" class="work-arrow" id="work-next" aria-label="Next demo">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
         </div>
+      </div>
 
-        <div class="work-grid">
-          <article class="card work-card reveal">
+      <div class="work-marquee" id="work-marquee" aria-label="Sector website demos">
+        <div class="work-track" id="work-track">
+          <article class="card work-card">
             <div class="work-preview" aria-hidden="true">
               <div class="preview-chrome">
                 <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                <span class="preview-url">ayushcmd.me</span>
+                <span class="preview-url">pharma-sample-6.vercel.app</span>
               </div>
-              <div class="preview-body preview-portfolio">
-                <div class="preview-prompt">&gt;_ portfolio</div>
-                <div class="preview-swatches">
-                  <span class="swatch swatch-cyan"></span>
-                  <span class="swatch swatch-soft"></span>
-                  <span class="swatch swatch-dark"></span>
-                  <span class="swatch swatch-gold"></span>
-                </div>
+              <div class="preview-shot">
+                <img src="assets/work/pharmacy.png" alt="Pharmacy Storefront homepage preview" width="1280" height="720" loading="lazy" decoding="async">
               </div>
             </div>
-
             <div class="work-content">
-              <h3>ayushcmd.me</h3>
-              <p>Portfolio website with multiple themes.</p>
-              <a class="work-link" href="https://ayushcmd.me" target="_blank" rel="noopener noreferrer">
-                <span>View project</span>
+              <span class="work-tag">Pharma</span>
+              <h3>Pharmacy Storefront</h3>
+              <p>Store details, map, WhatsApp contact and searchable medicine list.</p>
+              <a class="work-link" href="https://pharma-sample-6.vercel.app" target="_blank" rel="noopener noreferrer">
+                <span>View live demo</span>
                 <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
@@ -269,25 +279,118 @@
             </div>
           </article>
 
-          <article class="card work-card reveal">
+          <article class="card work-card">
             <div class="work-preview" aria-hidden="true">
               <div class="preview-chrome">
                 <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                <span class="preview-url">commoditychain.vercel.app</span>
+                <span class="preview-url">real-estate-sample-1-nu.vercel.app</span>
               </div>
-              <div class="preview-body preview-tracker">
-                <svg class="preview-chart" viewBox="0 0 240 72" preserveAspectRatio="none">
-                  <path d="M0 58 L38 46 L76 52 L114 30 L152 38 L190 16 L240 24" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-                  <path d="M0 58 L38 46 L76 52 L114 30 L152 38 L190 16 L240 24 L240 72 L0 72 Z" fill="rgba(34,211,238,0.12)"/>
-                </svg>
+              <div class="preview-shot">
+                <img src="assets/work/real-estate.png" alt="Real Estate Portal homepage preview" width="1280" height="720" loading="lazy" decoding="async">
               </div>
             </div>
-
             <div class="work-content">
-              <h3>CommodityChain</h3>
-              <p>Live tracker showing how commodity prices affect India.</p>
-              <a class="work-link" href="https://commoditychain.vercel.app" target="_blank" rel="noopener noreferrer">
-                <span>View project</span>
+              <span class="work-tag">Real Estate</span>
+              <h3>Real Estate Portal</h3>
+              <p>Property listings, featured homes and inquiry-focused layout.</p>
+              <a class="work-link" href="https://real-estate-sample-1-nu.vercel.app" target="_blank" rel="noopener noreferrer">
+                <span>View live demo</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card work-card">
+            <div class="work-preview" aria-hidden="true">
+              <div class="preview-chrome">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="preview-url">gym-sample-1-delta.vercel.app</span>
+              </div>
+              <div class="preview-shot">
+                <img src="assets/work/gym.png" alt="Fitness and Gym Studio homepage preview" width="1280" height="720" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="work-content">
+              <span class="work-tag">Gym &amp; Fitness</span>
+              <h3>Fitness &amp; Gym Studio</h3>
+              <p>Programs, trainers, schedules and membership plan showcase.</p>
+              <a class="work-link" href="https://gym-sample-1-delta.vercel.app" target="_blank" rel="noopener noreferrer">
+                <span>View live demo</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card work-card">
+            <div class="work-preview" aria-hidden="true">
+              <div class="preview-chrome">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="preview-url">travel-sample-1.vercel.app</span>
+              </div>
+              <div class="preview-shot">
+                <img src="assets/work/travel.png" alt="Travel and Tours Agency homepage preview" width="1280" height="720" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="work-content">
+              <span class="work-tag">Travel</span>
+              <h3>Travel &amp; Tours Agency</h3>
+              <p>Destination highlights, tour packages and booking sections.</p>
+              <a class="work-link" href="https://travel-sample-1.vercel.app" target="_blank" rel="noopener noreferrer">
+                <span>View live demo</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card work-card">
+            <div class="work-preview" aria-hidden="true">
+              <div class="preview-chrome">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="preview-url">photography-sample-1.vercel.app</span>
+              </div>
+              <div class="preview-shot">
+                <img src="assets/work/photography.png" alt="Photography Studio homepage preview" width="1280" height="720" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="work-content">
+              <span class="work-tag">Photography</span>
+              <h3>Photography Studio</h3>
+              <p>Visual gallery, portfolio categories and studio booking flow.</p>
+              <a class="work-link" href="https://photography-sample-1.vercel.app" target="_blank" rel="noopener noreferrer">
+                <span>View live demo</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card work-card">
+            <div class="work-preview" aria-hidden="true">
+              <div class="preview-chrome">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="preview-url">grocery-sample-1.vercel.app</span>
+              </div>
+              <div class="preview-shot">
+                <img src="assets/work/grocery.png" alt="Organic Grocery Store homepage preview" width="1280" height="720" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="work-content">
+              <span class="work-tag">Grocery</span>
+              <h3>Organic Grocery Store</h3>
+              <p>Fresh produce catalog, featured deals and modern storefront UI.</p>
+              <a class="work-link" href="https://grocery-sample-1.vercel.app" target="_blank" rel="noopener noreferrer">
+                <span>View live demo</span>
                 <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>

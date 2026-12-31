@@ -165,6 +165,64 @@ const EMAIL = "";    // e.g. "hello@strangetech.store"
   }
 
   /* ---------------------------------------------------------
+     4b. Work marquee: seamless infinite loop + arrow controls
+     --------------------------------------------------------- */
+  const workMarquee = document.getElementById("work-marquee");
+  const workTrack = document.getElementById("work-track");
+  const workPrev = document.getElementById("work-prev");
+  const workNext = document.getElementById("work-next");
+
+  if (workMarquee && workTrack && !reducedMotion) {
+    const originals = Array.from(workTrack.children);
+    originals.forEach((card) => {
+      const clone = card.cloneNode(true);
+      clone.setAttribute("aria-hidden", "true");
+      clone.querySelectorAll("a, button").forEach((el) => {
+        el.setAttribute("tabindex", "-1");
+      });
+      workTrack.appendChild(clone);
+    });
+
+    let manualOffset = 0;
+    let resumeTimer = null;
+
+    function getStepSize() {
+      const first = workTrack.querySelector(".work-card");
+      return first ? first.offsetWidth + 22 : 382;
+    }
+
+    function nudge(direction) {
+      const half = workTrack.scrollWidth / 2;
+      const computed = getComputedStyle(workTrack).transform;
+      let currentX = 0;
+      if (computed && computed !== "none") {
+        const matrix = new DOMMatrixReadOnly(computed);
+        currentX = matrix.m41;
+      }
+
+      manualOffset = currentX + direction * getStepSize();
+      if (manualOffset <= -half) manualOffset += half;
+      if (manualOffset > 0) manualOffset -= half;
+
+      workMarquee.classList.add("is-paused");
+      workTrack.style.animation = "none";
+      workTrack.style.transition = "transform 0.45s cubic-bezier(0.22, 1, 0.36, 1)";
+      workTrack.style.transform = `translateX(${manualOffset}px)`;
+
+      clearTimeout(resumeTimer);
+      resumeTimer = window.setTimeout(() => {
+        workTrack.style.transition = "";
+        workTrack.style.transform = "";
+        workTrack.style.animation = "";
+        workMarquee.classList.remove("is-paused");
+      }, 4500);
+    }
+
+    if (workPrev) workPrev.addEventListener("click", () => nudge(1));
+    if (workNext) workNext.addEventListener("click", () => nudge(-1));
+  }
+
+  /* ---------------------------------------------------------
      5. Process line that fills on scroll
      --------------------------------------------------------- */
   const processWrap = document.getElementById("process-wrap");
