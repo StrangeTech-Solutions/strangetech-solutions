@@ -1,0 +1,41 @@
+# StrangeTech Solutions
+
+> IT services company providing website development, domain setup, cloud hosting, business email, foundational SEO, payment integration, and ongoing website maintenance for local businesses in India.
+
+## Company Overview
+- **Name:** StrangeTech Solutions
+- **Website:** https://strangetechsolutions.online/
+- **Email:** contact@strangetechsolutions.online
+- **Founded:** 2011
+- **Service Area:** India
+- **GitHub Organization:** https://github.com/StrangeTech-Solutions
+- **Quote Request Form:** https://strangetechsolutions.online/#contact
+
+## Core Services
+1. **Website Development** — Fast, mobile-friendly websites tailored to business needs.
+2. **Domain and Hosting** — Domain registration guidance, DNS setup, and reliable hosting deployment.
+3. **Website Maintenance** — Routine updates, backups, and technical fixes.
+4. **Business Email** — Custom-domain professional email setup.
+5. **Online Presence and Basic SEO** — Foundational search visibility, metadata, and indexing setup.
+6. **Payment Integration** — Online payment gateway integration for business websites.
+
+## Ready-to-Customize Sector Demos
+- [Pharmacy Storefront](https://pharma-sample-6.vercel.app) — Store details, map, WhatsApp contact, and searchable medicine stock directory.
+- [Real Estate Portal](https://real-estate-sample-1-nu.vercel.app) — Property listings, featured homes, and inquiry-focused layout.
+- [Fitness & Gym Studio](https://gym-sample-1-delta.vercel.app) — Programs, trainers, schedules, and membership plan showcase.
+- [Travel & Tours Agency](https://travel-sample-1.vercel.app) — Destination highlights, tour packages, and booking sections.
+- [Photography Studio](https://photography-sample-1.vercel.app) — Visual gallery, portfolio categories, and studio booking flow.
+- [Organic Grocery Store](https://grocery-sample-1.vercel.app) — Fresh produce catalog, featured deals, and storefront layout.
+
+## Delivery Process
+1. **Talk** — Discuss business goals and requirements.
+2. **Quote** — Provide written scope, pricing, and delivery date.
+3. **Build** — Iterative development with progress reviews and feedback.
+4. **Launch** — Testing, deployment, and go-live.
+5. **Support** — Ongoing updates, backups, and issue resolution.
+
+## Frequently Asked Questions
+- **How much does a website cost?** Pricing depends on the pages and features needed. Free written quotes are available at https://strangetechsolutions.online/#contact.
+- **How long does it take?** A delivery date is provided in writing before work starts.
+- **Who owns the domain?** The client owns the domain; it is registered in the client's name.
+- **Can you promise the top spot on Google?** No one can honestly guarantee a #1 ranking. StrangeTech Solutions sets up strong technical SEO foundations.
