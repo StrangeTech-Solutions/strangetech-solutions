@@ -1,8 +1,9 @@
 /* =========================================================
    CONFIGURATION — EDIT THESE TWO VALUES BEFORE LAUNCH
    ========================================================= */
-const WHATSAPP = ""; // Country code + number, digits only, e.g. "919876543210"
-const EMAIL = "";    // e.g. "hello@strangetech.store"
+const WHATSAPP = ""; // Optional: country code + number, digits only, e.g. "919876543210"
+const EMAIL = "";    // Optional: e.g. "hello@strangetech.store"
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/moewbljg";
 
 /* =========================================================
    DO NOT NEED TO EDIT BELOW UNLESS CUSTOMIZING BEHAVIOUR
@@ -377,11 +378,13 @@ const EMAIL = "";    // e.g. "hello@strangetech.store"
   const serviceChipClear = document.getElementById("service-chip-clear");
   const contactSection = document.getElementById("contact");
 
+  const serviceInput = document.getElementById("field-service");
   let selectedService = "";
   let lastAutoPrompt = "";
 
   function setSelectedService(service) {
     selectedService = service;
+    if (serviceInput) serviceInput.value = service || "";
     if (serviceChip && serviceChipText) {
       if (service) {
         serviceChipText.textContent = service;
@@ -433,10 +436,12 @@ const EMAIL = "";    // e.g. "hello@strangetech.store"
   }
 
   /* ---------------------------------------------------------
-     9. Quote form validation & WhatsApp redirect
+     9. Quote form validation & Formspree submission
      --------------------------------------------------------- */
   const form = document.getElementById("quote-form");
   const statusEl = document.getElementById("form-status");
+  const submitBtn = document.getElementById("btn-submit");
+  const submitBtnText = document.getElementById("btn-submit-text");
 
   function showFieldError(input, errorId, message) {
     const errEl = document.getElementById(errorId);
@@ -525,49 +530,49 @@ const EMAIL = "";    // e.g. "hello@strangetech.store"
         return;
       }
 
-      // Build clean message for WhatsApp
-      const lines = ["Hello StrangeTech Solutions, I'd like a free quote:"];
-      if (selectedService) lines.push("Service: " + selectedService);
-      lines.push("Name: " + name);
-      lines.push("Phone: " + phone);
-      lines.push("Need: " + need);
-      if (deadline) lines.push("Deadline: " + deadline);
-      if (budget) lines.push("Budget: " + budget);
+      if (serviceInput) serviceInput.value = selectedService || "";
 
-      const message = lines.join("\n");
+      const endpoint = form.getAttribute("action") || FORMSPREE_ENDPOINT;
+      const formData = new FormData(form);
 
-      if (!cleanWhatsApp) {
-        const nodes = [
-          document.createTextNode("WhatsApp contact number is not set up yet. ")
-        ];
-        if (cleanEmail) {
-          nodes.push(document.createTextNode("You can email us at "));
-          const link = document.createElement("a");
-          link.href = "mailto:" + cleanEmail + "?subject=" + encodeURIComponent("Free quote request") + "&body=" + encodeURIComponent(message);
-          link.textContent = cleanEmail;
-          nodes.push(link);
-          nodes.push(document.createTextNode("."));
-        } else {
-          nodes.push(document.createTextNode("Set WHATSAPP (and optionally EMAIL) at the top of script.js to enable sending."));
-        }
-        setStatus("error", nodes);
-        return;
-      }
+      if (submitBtn) submitBtn.disabled = true;
+      if (submitBtnText) submitBtnText.textContent = "Sending...";
 
-      const waUrl = "https://wa.me/" + cleanWhatsApp + "?text=" + encodeURIComponent(message);
-      window.open(waUrl, "_blank", "noopener,noreferrer");
-
-      const openLink = document.createElement("a");
-      openLink.href = waUrl;
-      openLink.target = "_blank";
-      openLink.rel = "noopener noreferrer";
-      openLink.textContent = "click here to open WhatsApp";
-
-      setStatus("success", [
-        document.createTextNode("Opening WhatsApp with your quote details. If it didn't open, "),
-        openLink,
-        document.createTextNode(".")
-      ]);
+      fetch(endpoint, {
+        method: "POST",
+        body: formData,
+        headers: { Accept: "application/json" }
+      })
+        .then(async (res) => {
+          if (res.ok) {
+            form.reset();
+            lastAutoPrompt = "";
+            setSelectedService("");
+            setStatus("success", [
+              document.createTextNode("Thanks! Your quote request has been sent. We'll get back to you soon.")
+            ]);
+          } else {
+            let errMsg = "Something went wrong while sending your request. Please try again.";
+            try {
+              const data = await res.json();
+              if (data && Array.isArray(data.errors) && data.errors.length) {
+                errMsg = data.errors.map((err) => err.message).join(" ");
+              }
+            } catch (_) {
+              // Keep default message
+            }
+            setStatus("error", [document.createTextNode(errMsg)]);
+          }
+        })
+        .catch(() => {
+          setStatus("error", [
+            document.createTextNode("Network error. Please check your connection and try again.")
+          ]);
+        })
+        .finally(() => {
+          if (submitBtn) submitBtn.disabled = false;
+          if (submitBtnText) submitBtnText.textContent = "Send request";
+        });
     });
   }
 })();
