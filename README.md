@@ -1,16 +1,16 @@
 <div align="center">
-  <a href="https://strangetech-solutions.pages.dev">
+  <a href="https://strangetechsolutions.online">
     <img src="assets/readme-banner.svg" alt="StrangeTech Solutions — Websites, domain, hosting and maintenance support for local businesses." width="100%" />
   </a>
 
   <br /><br />
 
-  <a href="https://strangetech-solutions.pages.dev">
+  <a href="https://strangetechsolutions.online">
     <img src="assets/badge-live.svg" alt="Site: Live" />
   </a>
   <img src="assets/badge-stack.svg" alt="Stack: HTML, CSS, JS" />
-  <img src="assets/badge-host.svg" alt="Host: Cloudflare Pages" />
-  <a href="https://strangetech-solutions.pages.dev/#contact">
+  <img src="assets/badge-host.svg" alt="Host: Vercel" />
+  <a href="https://strangetechsolutions.online/#contact">
     <img src="assets/badge-quote.svg" alt="Quote: Request Quote" />
   </a>
 </div>
@@ -21,11 +21,11 @@
 
 ## About
 
-**StrangeTech Solutions** is an IT services business built for local businesses in India — covering websites, domains, hosting, business email, basic SEO, payment integration, and ongoing maintenance.
+**StrangeTech Solutions** is an IT services company built for local businesses in India — covering websites, domains, hosting, business email, basic SEO, payment integration, and ongoing maintenance.
 
-Started by **Ayush**, a Computer Science and Data Analytics student at IIT Patna. You speak directly to the person building and maintaining your site.
+Founded in 2011, we deliver straightforward engineering, clear written commitments, and dependable long-term support.
 
-**Live site:** [strangetech-solutions.pages.dev](https://strangetech-solutions.pages.dev)
+**Live site:** [strangetechsolutions.online](https://strangetechsolutions.online)
 
 <br />
 
@@ -39,7 +39,9 @@ Started by **Ayush**, a Computer Science and Data Analytics student at IIT Patna
 | **Styling** | Vanilla CSS3 (mobile-first, custom properties, `prefers-reduced-motion`) |
 | **Interactivity** | Vanilla JavaScript (zero frameworks, zero build step, zero backend) |
 | **Typography** | [Jersey 15](https://fonts.google.com/specimen/Jersey+15) (logo name and headings) · [Manrope](https://fonts.google.com/specimen/Manrope) (body and UI) |
-| **Hosting** | [Cloudflare Pages](https://pages.cloudflare.com/) (static deployment) |
+| **Hosting** | [Vercel](https://vercel.com/) (custom domain + SSL) |
+| **Forms** | [Formspree](https://formspree.io/) |
+| **Email** | `contact@strangetechsolutions.online` (Namecheap Email Forwarding + Resend SMTP) |
 
 <br />
 
@@ -50,17 +52,18 @@ Started by **Ayush**, a Computer Science and Data Analytics student at IIT Patna
 ```text
 index.html   # Page sections, metadata, social sharing tags, favicons
 style.css    # Theme palette, responsive layout, animations, reduced motion
-script.js    # Contact config, navigation, scroll progress, FAQ, validation
-assets/      # Logo, favicons, social preview image, README SVGs
+script.js    # Contact config, work marquee, navigation, scroll progress, FAQ, validation
+assets/      # Logo, favicons, social preview image, work screenshots, README SVGs
 ```
 
 ### Configuration
 
-Set your public contact details at the top of `script.js`:
+Public contact details are configured at the top of `script.js`:
 
 ```js
-const WHATSAPP = ""; // Country code + number, digits only (e.g. "919876543210")
-const EMAIL = "";    // e.g. "hello@strangetech.store"
+const WHATSAPP = "";
+const EMAIL = "contact@strangetechsolutions.online";
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/moewbljg";
 ```
 
 <br />
@@ -71,9 +74,8 @@ const EMAIL = "";    // e.g. "hello@strangetech.store"
 
 | Channel | Link |
 | :--- | :--- |
-| **Free Quote Form** | [strangetech-solutions.pages.dev/#contact](https://strangetech-solutions.pages.dev/#contact) |
-| **Email** | [ayush_24a12res897@iitp.ac.in](mailto:ayush_24a12res897@iitp.ac.in) |
-| **Portfolio** | [ayushcmd.me](https://ayushcmd.me) |
+| **Free Quote Form** | [strangetechsolutions.online/#contact](https://strangetechsolutions.online/#contact) |
+| **Email** | [contact@strangetechsolutions.online](mailto:contact@strangetechsolutions.online) |
 | **GitHub** | [github.com/StrangeTech-Solutions/strangetech-solutions](https://github.com/StrangeTech-Solutions/strangetech-solutions) |
 
 <br />
