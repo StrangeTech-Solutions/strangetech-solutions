@@ -2,7 +2,7 @@
    CONFIGURATION — EDIT THESE TWO VALUES BEFORE LAUNCH
    ========================================================= */
 const WHATSAPP = ""; // Optional: country code + number, digits only, e.g. "919876543210"
-const EMAIL = "";    // Optional: e.g. "hello@strangetech.store"
+const EMAIL = "contact@strangetechsolutions.online";
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/moewbljg";
 
 /* =========================================================
